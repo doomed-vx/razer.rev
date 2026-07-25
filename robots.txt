@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://doomed-vx.github.io/razer.rev/sitemap.xml
